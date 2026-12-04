@@ -38,22 +38,22 @@ Total: **5,176** lines of code across **45** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,481 · **Forks**: 60 · **Open issues**: 29 · **Contributors**: 9
+- **Stars**: 1,482 · **Forks**: 62 · **Open issues**: 29 · **Contributors**: 9
 
 ## Totals (cumulative)
 
-- **Releases**: 31 · **Merged PRs**: 16 · **Open PRs**: 1 · **Closed issues**: 27 · **Open issues**: 2 · **Commits**: 561
+- **Releases**: 31 · **Merged PRs**: 16 · **Open PRs**: 2 · **Closed issues**: 27 · **Open issues**: 2 · **Commits**: 561
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 2 | 0 | 0 | 0 | 0 | 37 |
-| last60d | 2026-10-04 | 2 | 0 | 0 | 1 | 0 | 37 |
-| 90d | 2026-09-04 | 4 | 0 | 0 | 1 | 0 | 95 |
-| last180d | 2026-06-06 | 10 | 1 | 0 | 4 | 0 | 236 |
-| 360d | 2025-12-08 | 22 | 13 | 1 | 22 | 1 | 469 |
-| last720d | 2024-12-13 | 31 | 16 | 1 | 27 | 2 | 561 |
+| 30d | 2026-11-04 | 2 | 0 | 1 | 0 | 0 | 37 |
+| last60d | 2026-10-05 | 2 | 0 | 1 | 1 | 0 | 37 |
+| 90d | 2026-09-05 | 4 | 0 | 1 | 1 | 0 | 95 |
+| last180d | 2026-06-07 | 10 | 1 | 1 | 4 | 0 | 236 |
+| 360d | 2025-12-09 | 22 | 13 | 2 | 22 | 1 | 469 |
+| last720d | 2024-12-14 | 31 | 16 | 2 | 27 | 2 | 561 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for cronboard lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261203.yml` · 2026-12-03T00:03:57Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:59:14Z._
