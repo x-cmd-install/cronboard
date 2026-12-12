@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 51131,
       "digest": "sha256:52c4944b4fe7f6279916a21fb1872bc9d505dfd66230d2fd951f44879cd42ac3",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-11-27T10:32:05Z",
       "updated_at": "2026-11-27T10:32:05Z",
       "browser_download_url": "https://github.com/antoniorodr/cronboard/releases/download/v1.4.0/cronboard-1.4.0-py3-none-any.whl"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 3169445,
       "digest": "sha256:015ba6590eca22451c83a8ff825d0876a2c4adb9d2d3587a65a81f48fd91a1b2",
-      "download_count": 45,
+      "download_count": 48,
       "created_at": "2026-11-27T10:32:04Z",
       "updated_at": "2026-11-27T10:32:04Z",
       "browser_download_url": "https://github.com/antoniorodr/cronboard/releases/download/v1.4.0/cronboard-1.4.0.tar.gz"
