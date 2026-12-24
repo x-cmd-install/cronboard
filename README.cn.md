@@ -48,12 +48,12 @@ x install cronboard
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 2 | 0 | 1 | 0 | 0 | 6 |
-| last60d | 2026-10-24 | 2 | 0 | 1 | 1 | 0 | 37 |
-| 90d | 2026-09-24 | 4 | 0 | 1 | 1 | 0 | 37 |
-| last180d | 2026-06-26 | 9 | 0 | 1 | 4 | 0 | 221 |
-| 360d | 2025-12-28 | 22 | 13 | 2 | 22 | 1 | 469 |
-| last720d | 2025-01-02 | 31 | 16 | 2 | 27 | 2 | 561 |
+| 30d | 2026-11-24 | 2 | 0 | 1 | 0 | 0 | 6 |
+| last60d | 2026-10-25 | 2 | 0 | 1 | 1 | 0 | 37 |
+| 90d | 2026-09-25 | 3 | 0 | 1 | 1 | 0 | 37 |
+| last180d | 2026-06-27 | 9 | 0 | 1 | 4 | 0 | 221 |
+| 360d | 2025-12-29 | 22 | 13 | 2 | 22 | 1 | 469 |
+| last720d | 2025-01-03 | 31 | 16 | 2 | 27 | 2 | 561 |
 
 ## Release 资产
 
@@ -61,14 +61,6 @@ x install cronboard
 |------|-----:|----------|
 | [cronboard-1.4.0-py3-none-any.whl](https://github.com/antoniorodr/cronboard/releases/download/v1.4.0/cronboard-1.4.0-py3-none-any.whl) | 49.9 KiB | `other` |
 | [cronboard-1.4.0.tar.gz](https://github.com/antoniorodr/cronboard/releases/download/v1.4.0/cronboard-1.4.0.tar.gz) | 3.0 MiB | `native/unknown` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/cronboard) 上共有 **3** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**0** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `1.4.0` | ✅ latest |
 
 ## 改进这些数据
 
@@ -79,4 +71,4 @@ cronboard 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261223.yml` · 2026-12-23T06:51:04Z._
+_数据快照: `data/card/261224.yml` · 2026-12-24T06:40:07Z._
