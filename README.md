@@ -38,7 +38,7 @@ Total: **5,176** lines of code across **45** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,486 · **Forks**: 65 · **Open issues**: 29 · **Contributors**: 9
+- **Stars**: 1,488 · **Forks**: 66 · **Open issues**: 29 · **Contributors**: 9
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **5,176** lines of code across **45** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-29 | 2 | 0 | 1 | 1 | 0 | 37 |
-| 90d | 2026-09-29 | 2 | 0 | 1 | 1 | 0 | 37 |
-| last180d | 2026-07-01 | 9 | 0 | 1 | 4 | 0 | 220 |
-| 360d | 2026-01-02 | 22 | 13 | 2 | 22 | 1 | 469 |
-| last720d | 2025-01-07 | 31 | 16 | 2 | 27 | 2 | 561 |
+| 30d | 2026-11-29 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-30 | 2 | 0 | 1 | 1 | 0 | 37 |
+| 90d | 2026-09-30 | 2 | 0 | 1 | 1 | 0 | 37 |
+| last180d | 2026-07-02 | 9 | 0 | 1 | 4 | 0 | 220 |
+| 360d | 2026-01-03 | 22 | 13 | 2 | 22 | 1 | 469 |
+| last720d | 2025-01-08 | 31 | 16 | 2 | 27 | 2 | 561 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for cronboard lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:23:41Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:39:43Z._
