@@ -1,3 +1,15 @@
+- repo: vaur
+  srcname: cronboard
+  binname: cronboard
+  visiblename: cronboard
+  version: 1.4.0
+  origversion: 1.4.0-1
+  status: newest
+  summary: A terminal-based dashboard for managing cron jobs
+  maintainers:
+    - antoniorodr@aur
+  licenses:
+    - Apache 2.0
 - repo: altsisyphus
   srcname: cronboard
   binnames:
